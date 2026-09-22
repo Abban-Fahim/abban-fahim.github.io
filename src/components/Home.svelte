@@ -19,8 +19,8 @@
 	<div class="flexCentred" style="justify-content: space-between;">
 		<div style="padding: 25px; width: 70vw;">
 			<h3>About me</h3>
-			<p>I'm <strong>Muhammad Abban</strong>, a student and aspiring researcher, hoping to improve this world a tiny bit with my skills and effort.</p>
-			<p>I completed my bachelor's in <strong>robotics</strong> at Heriot-Watt University, Dubai, in the spring of 2026, where I worked with <strong><a href="https://claudiozito.net/">Dr. Claudio Zito</a></strong> on grasp generation through probabilistic methods. For my honours thesis I worked on vision-based reinforcement learning for quadruped locomotion, supervise by <strong><a href="https://scholar.google.com/citations?hl=en&user=kLGaH8YAAAAJ">Dr. Nidhal Abdulaziz</a></strong>.</p>
+			<p>I'm <strong>Muhammad Abban</strong>, a student and robotics researcher, hoping to improve this world a tiny bit with my skills and effort.</p>
+			<p>I completed my bachelor's in <strong>robotics</strong> at Heriot-Watt University in the spring of 2026, where I worked with <strong><a href="https://hwudlabairoboticsresearch.github.io/">Dr. Claudio Zito</a></strong> on dexterous grasping through probabilistic methods. For my thesis I worked on vision-based reinforcement learning for quadruped locomotion, supervised by <strong><a href="https://scholar.google.com/citations?hl=en&user=kLGaH8YAAAAJ">Dr. Nidhal Abdulaziz</a></strong>.</p>
 		</div>
 		<img src="/moi.jpg" alt="a pic of me outdoors, in some amazing weather" style="width: 280px; border: 12px #17ad98 groove;">
 	</div>
@@ -33,8 +33,8 @@
 	</div>
 	
 	<div style="justify-content: space-around;">
-		<p>My research interests revolve around applying <strong>neuromorphic computing</strong> to <strong>robot learning</strong> and <strong>computer vision</strong> to create more <strong>energy-effecient</strong> and <strong>intelligent</strong> systems.
-		<p>Outside of academic work, I like to drink a lot of tea, am passionate about open-source, and sometimes read and compose music.</p>
+		<p>My research interests revolve around applying <strong>neuromorphic computing</strong> to <strong>robot learning</strong> and <strong>computer vision</strong> to enable <strong>energy-effecient</strong> and <strong>intelligent</strong> systems. I am also more broadly interested in computational neuroscience, and learning-based methods for generalisable skills in machines, such as world models.
+		<p>Outside of academic work, I like to drink a lot of tea, am passionate about open software and science, and sometimes read books and compose music.</p>
 	</div>
 
 	<!-- <h1>Hi there!</h1>

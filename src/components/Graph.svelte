@@ -48,7 +48,7 @@
 
 		// Create a simulation with several forces.
 		const simulation = d3.forceSimulation(nodes)
-			.force("link", d3.forceLink(links).id(d => d.id).strength(()=>0.01))
+			.force("link", d3.forceLink(links).id(d => d.id).strength(()=>0.001))
 			.force("charge", d3.forceManyBody())
 			.force("center", d3.forceCenter(width / 2, height / 2).strength(0.01))
 			.on("tick", ticked);
